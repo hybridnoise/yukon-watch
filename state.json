@@ -115,6 +115,7 @@
     "/create",
     "/curvesmash",
     "/ecdsafail-lean",
+    "/evm.fast",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
@@ -124,7 +125,7 @@
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 19"
+   "showing": "6 of 15"
   },
   "layr_repos": [
    "EigenHopper",
@@ -369,7 +370,7 @@
    "eigenlabs-yukon-staging/ecdl-asymptotic-speedup-v2": "https://github.com/eigenlabs-yukon-staging/ecdl-asymptotic-speedup-v2/pull/3",
    "eigenlabs-yukon-staging/factor-breaker": "https://github.com/eigenlabs-yukon-staging/factor-breaker/pull/12",
    "eigenlabs-yukon-staging/factor-breaker-bigo": "https://github.com/eigenlabs-yukon-staging/factor-breaker-bigo/pull/2",
-   "eigenlabs-yukon-staging/factor-breaker-open": "https://github.com/eigenlabs-yukon-staging/factor-breaker-open/pull/285",
+   "eigenlabs-yukon-staging/factor-breaker-open": "https://github.com/eigenlabs-yukon-staging/factor-breaker-open/pull/286",
    "eigenlabs-yukon-staging/p-equals-np-lean-proof": "https://github.com/eigenlabs-yukon-staging/p-equals-np-lean-proof/pull/146",
    "eigenlabs-yukon-staging/p-neq-np-lean-proof": "https://github.com/eigenlabs-yukon-staging/p-neq-np-lean-proof/pull/6",
    "eigenlabs-yukon-staging/proof-golf-kakeya": "https://github.com/eigenlabs-yukon-staging/proof-golf-kakeya/pull/500",
@@ -377,8 +378,8 @@
    "eigenlabs-yukon-staging/proof-golf-praxis-lines-100": "https://github.com/eigenlabs-yukon-staging/proof-golf-praxis-lines-100/pull/65",
    "eigenlabs-yukon-staging/proof-golf-praxis-steps": "https://github.com/eigenlabs-yukon-staging/proof-golf-praxis-steps/pull/31",
    "eigenlabs-yukon-staging/proof-golf-praxis-verified": "https://github.com/eigenlabs-yukon-staging/proof-golf-praxis-verified/pull/76",
-   "eigenlabs-yukon-staging/proof-golf-quantum-lattices": "https://github.com/eigenlabs-yukon-staging/proof-golf-quantum-lattices/pull/53",
-   "eigenlabs-yukon-staging/shrink-praxis": "https://github.com/eigenlabs-yukon-staging/shrink-praxis/pull/1064",
+   "eigenlabs-yukon-staging/proof-golf-quantum-lattices": "https://github.com/eigenlabs-yukon-staging/proof-golf-quantum-lattices/pull/55",
+   "eigenlabs-yukon-staging/shrink-praxis": "https://github.com/eigenlabs-yukon-staging/shrink-praxis/pull/1066",
    "layr-labs/arena-fortress": "https://github.com/Layr-Labs/arena-fortress/pull/159",
    "layr-labs/curvesma.sh": "https://github.com/Layr-Labs/curvesma.sh/pull/4418",
    "layr-labs/dcp": "https://github.com/Layr-Labs/dcp/pull/1840",
