@@ -87,8 +87,8 @@
    "mooselumph/dcp/main": "open",
    "mooselumph/hashsmash-pareto/blake3": "paused",
    "mooselumph/hashsmash-pareto/poseidon": "open",
-   "mooselumph/hashsmash-pareto/sha256": "paused",
-   "mooselumph/hashsmash-pareto/sha3-256": "paused",
+   "mooselumph/hashsmash-pareto/sha256": "open",
+   "mooselumph/hashsmash-pareto/sha3-256": "open",
    "mooselumph/hashsmash/blake3-r1-exploratory": "closed",
    "mooselumph/hashsmash/blake3-r2-exploratory": "open",
    "mooselumph/hashsmash/sha256-r31-exploratory": "closed",
@@ -115,7 +115,6 @@
     "/create",
     "/curvesmash",
     "/ecdsafail-lean",
-    "/evm.fast",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
@@ -125,7 +124,7 @@
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 15"
+   "showing": "6 of 19"
   },
   "layr_repos": [
    "EigenHopper",
