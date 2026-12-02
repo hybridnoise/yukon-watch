@@ -115,6 +115,7 @@
     "/create",
     "/curvesmash",
     "/ecdsafail-lean",
+    "/evm.fast",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
@@ -124,7 +125,7 @@
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 19"
+   "showing": "6 of 15"
   },
   "layr_repos": [
    "EigenHopper",
