@@ -112,9 +112,10 @@
   },
   "homepage": {
    "links": [
+    "/circuitbreaker",
+    "/commit-golf",
     "/create",
-    "/curvesmash",
-    "/ecdsafail-lean",
+    "/dcp",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
@@ -124,7 +125,7 @@
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 19"
+   "showing": "6 of 22"
   },
   "layr_repos": [
    "EigenHopper",
