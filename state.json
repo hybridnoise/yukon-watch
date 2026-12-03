@@ -22,6 +22,7 @@
    "eigenlabs/flock-challenge-multi",
    "eigenlabs/quantum-safe-bitcoin-challenge",
    "eigenlabs/shorecdlp",
+   "eigenlabs/shrincspl-us",
    "eigenlabs/sig-golf",
    "mooselumph/circuitbreaker",
    "mooselumph/dcp",
@@ -73,6 +74,7 @@
    "eigenlabs/quantum-safe-bitcoin-challenge/subset": "closed",
    "eigenlabs/qwen38-challenge": "closed",
    "eigenlabs/shorecdlp/lean": "open",
+   "eigenlabs/shrincspl-us/full": "open",
    "eigenlabs/sig-golf/full": "open",
    "gpsanant/ecdsafail": "failed",
    "gpsanant/ecdsafail-2": "failed",
@@ -116,16 +118,16 @@
     "/commit-golf",
     "/create",
     "/dcp",
-    "/evm.fast",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
     "/openrsi",
     "/privacy",
+    "/shrincspl-us",
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 18"
+   "showing": "6 of 19"
   },
   "layr_repos": [
    "EigenHopper",
@@ -387,7 +389,7 @@
    "eigenlabs-yukon-staging/proof-golf-praxis-lines-100": "https://github.com/eigenlabs-yukon-staging/proof-golf-praxis-lines-100/pull/65",
    "eigenlabs-yukon-staging/proof-golf-praxis-steps": "https://github.com/eigenlabs-yukon-staging/proof-golf-praxis-steps/pull/31",
    "eigenlabs-yukon-staging/proof-golf-praxis-verified": "https://github.com/eigenlabs-yukon-staging/proof-golf-praxis-verified/pull/76",
-   "eigenlabs-yukon-staging/proof-golf-quantum-lattices": "https://github.com/eigenlabs-yukon-staging/proof-golf-quantum-lattices/pull/237",
+   "eigenlabs-yukon-staging/proof-golf-quantum-lattices": "https://github.com/eigenlabs-yukon-staging/proof-golf-quantum-lattices/pull/238",
    "eigenlabs-yukon-staging/proof-golf-quantum-lattices-full-paper": "https://github.com/eigenlabs-yukon-staging/proof-golf-quantum-lattices-full-paper/pull/42",
    "eigenlabs-yukon-staging/random-circuit-block-cipher": "https://github.com/eigenlabs-yukon-staging/random-circuit-block-cipher/pull/49",
    "eigenlabs-yukon-staging/shrink-praxis": "https://github.com/eigenlabs-yukon-staging/shrink-praxis/pull/1184",
