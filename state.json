@@ -112,20 +112,20 @@
   },
   "homepage": {
    "links": [
-    "/circuitbreaker",
-    "/commit-golf",
     "/create",
-    "/dcp",
+    "/curvesmash",
+    "/ecdsafail-lean",
     "/evm.fast",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
     "/openrsi",
     "/privacy",
+    "/shorecdlp",
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 18"
+   "showing": "6 of 15"
   },
   "layr_repos": [
    "EigenHopper",
@@ -320,6 +320,7 @@
    "security-shared-workflows",
    "self-slashing-avs",
    "shor-ecdlp-lean",
+   "shrincs.golf",
    "sidecar",
    "sidecar-calculations",
    "sig.golf",
@@ -360,6 +361,11 @@
    "21799747875": {
     "at": "2026-11-18T21:48:00Z",
     "repo": "Layr-Labs/openrsi-problems",
+    "type": "PublicEvent"
+   },
+   "22150753371": {
+    "at": "2026-11-03T19:51:55Z",
+    "repo": "Layr-Labs/shrincs.golf",
     "type": "PublicEvent"
    }
   },
