@@ -117,7 +117,6 @@
     "/create",
     "/curvesmash",
     "/ecdsafail-lean",
-    "/evm.fast",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
@@ -127,7 +126,7 @@
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 15"
+   "showing": "6 of 19"
   },
   "layr_repos": [
    "EigenHopper",
@@ -391,7 +390,7 @@
    "eigenlabs-yukon-staging/proof-golf-praxis-steps": "https://github.com/eigenlabs-yukon-staging/proof-golf-praxis-steps/pull/31",
    "eigenlabs-yukon-staging/proof-golf-praxis-verified": "https://github.com/eigenlabs-yukon-staging/proof-golf-praxis-verified/pull/76",
    "eigenlabs-yukon-staging/proof-golf-quantum-lattices": "https://github.com/eigenlabs-yukon-staging/proof-golf-quantum-lattices/pull/283",
-   "eigenlabs-yukon-staging/proof-golf-quantum-lattices-full-paper": "https://github.com/eigenlabs-yukon-staging/proof-golf-quantum-lattices-full-paper/pull/53",
+   "eigenlabs-yukon-staging/proof-golf-quantum-lattices-full-paper": "https://github.com/eigenlabs-yukon-staging/proof-golf-quantum-lattices-full-paper/pull/54",
    "eigenlabs-yukon-staging/random-circuit-block-cipher": "https://github.com/eigenlabs-yukon-staging/random-circuit-block-cipher/pull/49",
    "eigenlabs-yukon-staging/shrink-praxis": "https://github.com/eigenlabs-yukon-staging/shrink-praxis/pull/1184",
    "layr-labs/arena-fortress": "https://github.com/Layr-Labs/arena-fortress/pull/159",
