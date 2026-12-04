@@ -373,7 +373,7 @@
   },
   "validate_prs": {
    "eigenlabs-yukon-staging/aes-smash": "https://github.com/eigenlabs-yukon-staging/aes-smash/pull/1",
-   "eigenlabs-yukon-staging/aessmash-pareto-v2": "https://github.com/eigenlabs-yukon-staging/aessmash-pareto-v2/pull/1",
+   "eigenlabs-yukon-staging/aessmash-pareto-v2": "https://github.com/eigenlabs-yukon-staging/aessmash-pareto-v2/pull/2",
    "eigenlabs-yukon-staging/aessmash-r6": "https://github.com/eigenlabs-yukon-staging/aessmash-r6/pull/1",
    "eigenlabs-yukon-staging/aessmash-r7": "https://github.com/eigenlabs-yukon-staging/aessmash-r7/pull/1",
    "eigenlabs-yukon-staging/better-verifiers-real-paper": "https://github.com/eigenlabs-yukon-staging/better-verifiers-real-paper/pull/10",
@@ -390,7 +390,7 @@
    "eigenlabs-yukon-staging/proof-golf-praxis-lines-100": "https://github.com/eigenlabs-yukon-staging/proof-golf-praxis-lines-100/pull/65",
    "eigenlabs-yukon-staging/proof-golf-praxis-steps": "https://github.com/eigenlabs-yukon-staging/proof-golf-praxis-steps/pull/31",
    "eigenlabs-yukon-staging/proof-golf-praxis-verified": "https://github.com/eigenlabs-yukon-staging/proof-golf-praxis-verified/pull/76",
-   "eigenlabs-yukon-staging/proof-golf-quantum-lattices": "https://github.com/eigenlabs-yukon-staging/proof-golf-quantum-lattices/pull/255",
+   "eigenlabs-yukon-staging/proof-golf-quantum-lattices": "https://github.com/eigenlabs-yukon-staging/proof-golf-quantum-lattices/pull/256",
    "eigenlabs-yukon-staging/proof-golf-quantum-lattices-full-paper": "https://github.com/eigenlabs-yukon-staging/proof-golf-quantum-lattices-full-paper/pull/42",
    "eigenlabs-yukon-staging/random-circuit-block-cipher": "https://github.com/eigenlabs-yukon-staging/random-circuit-block-cipher/pull/49",
    "eigenlabs-yukon-staging/shrink-praxis": "https://github.com/eigenlabs-yukon-staging/shrink-praxis/pull/1184",
