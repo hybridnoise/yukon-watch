@@ -114,15 +114,16 @@
   },
   "homepage": {
    "links": [
+    "/circuitbreaker",
+    "/commit-golf",
     "/create",
-    "/curvesmash",
-    "/ecdsafail-lean",
+    "/dcp",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
     "/openrsi",
     "/privacy",
-    "/shorecdlp",
+    "/shrincspl-us",
     "/terms",
     "/virtualembryo"
    ],
