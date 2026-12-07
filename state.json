@@ -69,6 +69,7 @@
    "eigenlabs/heesch": "paused",
    "eigenlabs/lighter-prover-challenge": "closed",
    "eigenlabs/mlxfast-challenge": "closed",
+   "eigenlabs/mlxfast-inkling2-mini": "open",
    "eigenlabs/mlxfast-muse-glimmer-30b": "closed",
    "eigenlabs/quantum-safe-bitcoin-challenge/pinning": "closed",
    "eigenlabs/quantum-safe-bitcoin-challenge/subset": "closed",
@@ -127,7 +128,7 @@
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 20"
+   "showing": "6 of 21"
   },
   "layr_repos": [
    "EigenHopper",
