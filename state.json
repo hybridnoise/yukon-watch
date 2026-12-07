@@ -114,20 +114,20 @@
   },
   "homepage": {
    "links": [
+    "/circuitbreaker",
+    "/commit-golf",
     "/create",
-    "/curvesmash",
-    "/ecdsafail-lean",
-    "/evm.fast",
+    "/dcp",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
     "/openrsi",
     "/privacy",
-    "/shorecdlp",
+    "/shrincspl-us",
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 15"
+   "showing": "6 of 20"
   },
   "layr_repos": [
    "EigenHopper",
@@ -285,6 +285,7 @@
    "mlxfast-challenge",
    "mlxfast-challenge-dev",
    "mlxfast-gemma4-26b-a4b-engine",
+   "mlxfast-inkling2-mini-engine",
    "mlxfast-muse-glimmer-30b-engine",
    "mlxfast-nemotron35-30b-a3b-engine",
    "mlxfast-qwen38-125b-a6b-engine",
