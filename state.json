@@ -115,20 +115,20 @@
   },
   "homepage": {
    "links": [
+    "/circuitbreaker",
     "/commit-golf",
     "/create",
-    "/cudafast",
-    "/curvesmash",
+    "/dcp",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
-    "/mlxfast",
+    "/openrsi",
     "/privacy",
     "/shrincspl-us",
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 21"
+   "showing": "6 of 23"
   },
   "layr_repos": [
    "EigenHopper",
