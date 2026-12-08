@@ -15,6 +15,7 @@
    "Holindauer/labinius-fast",
    "brandon-eigenlabs/arena-fortress-s0",
    "eigenlabs/commit-golf",
+   "eigenlabs/consensus-fast",
    "eigenlabs/ecdsafail-lean",
    "eigenlabs/eip8200-challenges",
    "eigenlabs/evm-fast",
@@ -58,6 +59,7 @@
    "eigenlabs/commit-golf/commit-golf-96-32-product": "open",
    "eigenlabs/commit-golf/pareto": "open",
    "eigenlabs/commit-golf/product": "open",
+   "eigenlabs/consensus-fast/full": "open",
    "eigenlabs/cudafast-muse-glimmer-30b": "closed",
    "eigenlabs/ecdsafail-lean/lean": "open",
    "eigenlabs/eip8200-challenges/modexp": "open",
@@ -116,9 +118,9 @@
   "homepage": {
    "links": [
     "/commit-golf",
+    "/consensus-fast",
     "/create",
     "/cudafast",
-    "/curvesmash",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
@@ -128,7 +130,7 @@
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 21"
+   "showing": "6 of 22"
   },
   "layr_repos": [
    "EigenHopper",
@@ -164,6 +166,7 @@
    "clout-cards",
    "commit.golf",
    "compute-escrow-privy",
+   "consensus-fast-public",
    "crypto-libs",
    "cs-sandboxing-poc",
    "cudafast-bonsai2-9b-engine",
@@ -370,6 +373,11 @@
    "22150753371": {
     "at": "2026-11-03T19:51:55Z",
     "repo": "Layr-Labs/shrincs.golf",
+    "type": "PublicEvent"
+   },
+   "22706441170": {
+    "at": "2026-12-07T06:58:05Z",
+    "repo": "Layr-Labs/consensus-fast-public",
     "type": "PublicEvent"
    }
   },
