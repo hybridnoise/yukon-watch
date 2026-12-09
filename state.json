@@ -120,18 +120,19 @@
   "homepage": {
    "links": [
     "/create",
+    "/cudafast",
     "/curvesmash",
-    "/ecdsafail-lean",
     "/giveaway-rules",
+    "/labinius",
     "/leaderboard",
     "/lighter",
+    "/mlxfast",
     "/openrsi",
     "/privacy",
-    "/shorecdlp",
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 19"
+   "showing": "6 of 17"
   },
   "layr_repos": [
    "EigenHopper",
