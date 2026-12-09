@@ -186,6 +186,7 @@
    "dirk",
    "documentation",
    "docusaurus",
+   "doubly-efficient-pir",
    "dungeness",
    "ecdsafail-challenge",
    "ecdsafail-lean",
@@ -378,6 +379,11 @@
    "22706441170": {
     "at": "2026-12-07T06:58:05Z",
     "repo": "Layr-Labs/consensus-fast-public",
+    "type": "PublicEvent"
+   },
+   "22869306769": {
+    "at": "2026-11-10T19:16:11Z",
+    "repo": "Layr-Labs/doubly-efficient-pir",
     "type": "PublicEvent"
    }
   },
