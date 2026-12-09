@@ -16,6 +16,7 @@
    "brandon-eigenlabs/arena-fortress-s0",
    "eigenlabs/commit-golf",
    "eigenlabs/consensus-fast",
+   "eigenlabs/doubly-efficient-pir",
    "eigenlabs/ecdsafail-lean",
    "eigenlabs/eip8200-challenges",
    "eigenlabs/evm-fast",
@@ -61,6 +62,7 @@
    "eigenlabs/commit-golf/product": "open",
    "eigenlabs/consensus-fast/full": "open",
    "eigenlabs/cudafast-muse-glimmer-30b": "closed",
+   "eigenlabs/doubly-efficient-pir/main": "open",
    "eigenlabs/ecdsafail-lean/lean": "open",
    "eigenlabs/eip8200-challenges/modexp": "open",
    "eigenlabs/eip8200-challenges/ripemd160": "open",
@@ -120,7 +122,7 @@
     "/commit-golf",
     "/consensus-fast",
     "/create",
-    "/cudafast",
+    "/depircheaper",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
@@ -130,7 +132,7 @@
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 22"
+   "showing": "6 of 23"
   },
   "layr_repos": [
    "EigenHopper",
