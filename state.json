@@ -68,7 +68,7 @@
    "eigenlabs/eip8200-challenges/ripemd160": "open",
    "eigenlabs/evm-fast-rocq/rocq": "open",
    "eigenlabs/evm-fast/lean": "open",
-   "eigenlabs/flock-challenge": "open",
+   "eigenlabs/flock-challenge": "closed",
    "eigenlabs/flock-challenge-multi/x86": "closed",
    "eigenlabs/heesch": "paused",
    "eigenlabs/lighter-prover-challenge": "closed",
@@ -120,18 +120,19 @@
   "homepage": {
    "links": [
     "/create",
+    "/cudafast",
     "/curvesmash",
-    "/ecdsafail-lean",
     "/giveaway-rules",
+    "/labinius",
     "/leaderboard",
     "/lighter",
+    "/mlxfast",
     "/openrsi",
     "/privacy",
-    "/shorecdlp",
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 19"
+   "showing": "6 of 16"
   },
   "layr_repos": [
    "EigenHopper",
