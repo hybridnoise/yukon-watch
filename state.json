@@ -69,7 +69,7 @@
    "eigenlabs/evm-fast-rocq/rocq": "open",
    "eigenlabs/evm-fast/lean": "open",
    "eigenlabs/flock-challenge": "open",
-   "eigenlabs/flock-challenge-multi/x86": "open",
+   "eigenlabs/flock-challenge-multi/x86": "closed",
    "eigenlabs/heesch": "paused",
    "eigenlabs/lighter-prover-challenge": "closed",
    "eigenlabs/mlxfast-challenge": "closed",
@@ -119,20 +119,19 @@
   },
   "homepage": {
    "links": [
-    "/commit-golf",
-    "/consensus-fast",
     "/create",
-    "/depircheaper",
+    "/curvesmash",
+    "/ecdsafail-lean",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
-    "/mlxfast",
+    "/openrsi",
     "/privacy",
-    "/shrincspl-us",
+    "/shorecdlp",
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 23"
+   "showing": "6 of 19"
   },
   "layr_repos": [
    "EigenHopper",
