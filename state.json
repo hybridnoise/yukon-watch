@@ -122,20 +122,20 @@
   },
   "homepage": {
    "links": [
+    "/consensus-fast",
     "/create",
-    "/cudafast",
-    "/curvesmash",
+    "/depircheaper",
     "/giveaway-rules",
-    "/labinius",
     "/leaderboard",
     "/lighter",
     "/mlxfast",
-    "/openrsi",
     "/privacy",
+    "/recursion.fast",
+    "/shrincspl-us",
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 16"
+   "showing": "6 of 23"
   },
   "layr_repos": [
    "EigenHopper",
@@ -415,7 +415,7 @@
    "eigenlabs-yukon-staging/hidden-sky": "https://github.com/eigenlabs-yukon-staging/hidden-sky/pull/12",
    "eigenlabs-yukon-staging/p-equals-np-lean-proof": "https://github.com/eigenlabs-yukon-staging/p-equals-np-lean-proof/pull/147",
    "eigenlabs-yukon-staging/p-neq-np-lean-proof": "https://github.com/eigenlabs-yukon-staging/p-neq-np-lean-proof/pull/7",
-   "eigenlabs-yukon-staging/polymul": "https://github.com/eigenlabs-yukon-staging/polymul/pull/8",
+   "eigenlabs-yukon-staging/polymul": "https://github.com/eigenlabs-yukon-staging/polymul/pull/9",
    "eigenlabs-yukon-staging/pqglow-consensus": "https://github.com/eigenlabs-yukon-staging/pqglow-consensus/pull/8",
    "eigenlabs-yukon-staging/pqglow-open": "https://github.com/eigenlabs-yukon-staging/pqglow-open/pull/19",
    "eigenlabs-yukon-staging/proof-golf-kakeya": "https://github.com/eigenlabs-yukon-staging/proof-golf-kakeya/pull/590",
