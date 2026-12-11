@@ -8,7 +8,7 @@
   "org_events": 0,
   "validate_prs": 0
  },
- "heartbeat_date": "2026-12-10",
+ "heartbeat_date": "2026-12-11",
  "snapshots": {
   "api_challenges": [
    "Holindauer/curvesmash",
@@ -412,11 +412,11 @@
    "eigenlabs-yukon-staging/factor-breaker": "https://github.com/eigenlabs-yukon-staging/factor-breaker/pull/12",
    "eigenlabs-yukon-staging/factor-breaker-bigo": "https://github.com/eigenlabs-yukon-staging/factor-breaker-bigo/pull/2",
    "eigenlabs-yukon-staging/factor-breaker-open": "https://github.com/eigenlabs-yukon-staging/factor-breaker-open/pull/383",
-   "eigenlabs-yukon-staging/hermite-svp-heuristic-v2": "https://github.com/eigenlabs-yukon-staging/hermite-svp-heuristic-v2/pull/7",
+   "eigenlabs-yukon-staging/hermite-svp-heuristic-v2": "https://github.com/eigenlabs-yukon-staging/hermite-svp-heuristic-v2/pull/8",
    "eigenlabs-yukon-staging/hidden-sky": "https://github.com/eigenlabs-yukon-staging/hidden-sky/pull/12",
    "eigenlabs-yukon-staging/p-equals-np-lean-proof": "https://github.com/eigenlabs-yukon-staging/p-equals-np-lean-proof/pull/147",
    "eigenlabs-yukon-staging/p-neq-np-lean-proof": "https://github.com/eigenlabs-yukon-staging/p-neq-np-lean-proof/pull/7",
-   "eigenlabs-yukon-staging/polymul": "https://github.com/eigenlabs-yukon-staging/polymul/pull/15",
+   "eigenlabs-yukon-staging/polymul": "https://github.com/eigenlabs-yukon-staging/polymul/pull/16",
    "eigenlabs-yukon-staging/pqglow-consensus": "https://github.com/eigenlabs-yukon-staging/pqglow-consensus/pull/8",
    "eigenlabs-yukon-staging/pqglow-open": "https://github.com/eigenlabs-yukon-staging/pqglow-open/pull/25",
    "eigenlabs-yukon-staging/proof-golf-kakeya": "https://github.com/eigenlabs-yukon-staging/proof-golf-kakeya/pull/590",
@@ -440,7 +440,7 @@
    "layr-labs/hash-smash-pareto": "https://github.com/Layr-Labs/hash-smash-pareto/pull/1707",
    "layr-labs/labinius-fast-challenge": "https://github.com/Layr-Labs/labinius-fast-challenge/pull/3345",
    "mooselumph/hash-smash-pareto": "https://github.com/mooselumph/hash-smash-pareto/pull/348",
-   "proximity-prize/proximity-prize": "https://github.com/proximity-prize/proximity-prize/pull/749"
+   "proximity-prize/proximity-prize": "https://github.com/proximity-prize/proximity-prize/pull/750"
   }
  }
 }
