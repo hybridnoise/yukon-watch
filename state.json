@@ -122,20 +122,20 @@
   },
   "homepage": {
    "links": [
+    "/consensus-fast",
     "/create",
-    "/cudafast",
-    "/curvesmash",
+    "/depircheaper",
     "/giveaway-rules",
-    "/labinius",
     "/leaderboard",
     "/lighter",
     "/mlxfast",
-    "/openrsi",
     "/privacy",
+    "/recursion.fast",
+    "/shrincspl-us",
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 16"
+   "showing": "6 of 23"
   },
   "layr_repos": [
    "EigenHopper",
