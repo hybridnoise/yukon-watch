@@ -97,7 +97,7 @@
    "mooselumph/dcp/main": "open",
    "mooselumph/hashsmash-pareto/blake3": "open",
    "mooselumph/hashsmash-pareto/poseidon": "open",
-   "mooselumph/hashsmash-pareto/sha256": "paused",
+   "mooselumph/hashsmash-pareto/sha256": "open",
    "mooselumph/hashsmash-pareto/sha3-256": "open",
    "mooselumph/hashsmash/blake3-r1-exploratory": "closed",
    "mooselumph/hashsmash/blake3-r2-exploratory": "open",
