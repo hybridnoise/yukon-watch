@@ -122,20 +122,20 @@
   },
   "homepage": {
    "links": [
-    "/commit-golf",
     "/consensus-fast",
     "/create",
     "/depircheaper",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
+    "/mlxfast",
     "/privacy",
     "/recursion.fast",
     "/shrincspl-us",
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 26"
+   "showing": "6 of 21"
   },
   "layr_repos": [
    "EigenHopper",
