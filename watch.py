@@ -2,7 +2,12 @@
 """Yukon challenge watcher (runs free in GitHub Actions every 15 minutes).
 
 Fingerprints only what matters, compares to state.json, and POSTs a short
-change note to a Grok Bot webhook routine ONLY when something differs.
+change note to a Grok Bot webhook routine ONLY for news: a homepage link
+never seen before, a new challenge, track, or repo, a track moving to
+open/ready from something other than open/ready/paused, a move into
+validating from something other than open/ready/paused, or a new org
+event. Homepage rotations, "Showing N of M" flips, closes, pauses,
+resumes, and removals are saved but not posted.
 Scores / leaderboard numbers are deliberately ignored.
 
 Env: YUKON_WEBHOOK_URL, YUKON_WEBHOOK_KEY (repo secrets), GITHUB_TOKEN (auto).
@@ -162,6 +167,43 @@ def diff(kind, old, new):
         return {"new_events": list(a.values())} if a else None
 
 
+# ---- significance filter: only these wake the Grok Bot routine -----------
+def significant(d, seen_links):
+    """Trim a change to what can be news; return None when nothing is.
+
+    Drops homepage rotations and count flips, closes, pauses, resumes,
+    and removals. Keeps never-seen homepage links, new API challenges,
+    new tracks, tracks moving to open/ready from anything other than
+    open/ready/paused, a move into validating from anything other than
+    open/ready/paused, new Layr-Labs repos, new Validate-PR repos, and
+    new org repo events.
+    """
+    k = d["kind"]
+    if k == "homepage":
+        new = [l for l in d.get("links_added", []) if l not in seen_links]
+        return {"kind": k, "links_added": new} if new else None
+    if k in ("api_challenges", "layr_repos"):
+        return {"kind": k, "added": d["added"]} if d.get("added") else None
+    if k == "api_tracks":
+        ch = {}
+        live = {"open", "ready"}
+        quiet_before_live = live | {"paused"}
+        quiet_before_validating = live | {"validating", "paused"}
+        for name, tr in d.get("status_changed", {}).items():
+            parts = [x.strip().lower() for x in tr.split("->")]
+            if len(parts) != 2:
+                ch[name] = tr  # unexpected shape: do not swallow it
+                continue
+            old, new = parts
+            opening = new in live and old not in quiet_before_live
+            into_validating = new == "validating" and old not in quiet_before_validating
+            if opening or into_validating:
+                ch[name] = tr
+        added = d.get("added") or {}
+        return {"kind": k, "added": added, "status_changed": ch} if added or ch else None
+    return d  # validate_prs, org_events: already new-only
+
+
 def merge(kind, old, new):
     """What to store. Cumulative sets for PR repos and event ids."""
     if kind == "validate_prs":
@@ -214,6 +256,18 @@ def main():
             changes.append({"kind": kind, **d})
         new_snaps[kind] = merge(kind, snaps.get(kind), cur)
 
+    seen_links = set(state.get("homepage_seen_links") or [])
+    if not seen_links:  # first run: everything visible so far counts as seen
+        seen_links = set((snaps.get("homepage") or {}).get("links") or [])
+    raw = changes
+    changes = [c for c in (significant(x, seen_links) for x in raw) if c]
+    if raw and not changes:
+        print("suppressed, not posting:", json.dumps(raw)[:1500])
+    elif raw != changes:
+        print("suppressed some; raw:", json.dumps(raw)[:1500])
+    if new_snaps.get("homepage"):
+        seen_links |= set(new_snaps["homepage"].get("links") or [])
+
     note = None
     if force:
         note = {"source": "yukon-watch", "kind": "test", "at": now.isoformat(), "changes": []}
@@ -238,6 +292,7 @@ def main():
 
     if save:
         state["snapshots"] = new_snaps
+        state["homepage_seen_links"] = sorted(seen_links)
     state["fail_streak"], state["degraded"] = fails, sorted(degraded)
     state.pop("last_run_et", None)
     state["heartbeat_date"] = now.strftime("%Y-%m-%d")  # one commit/day keeps the schedule alive
