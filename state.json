@@ -9,6 +9,32 @@
   "validate_prs": 0
  },
  "heartbeat_date": "2026-12-14",
+ "homepage_seen_links": [
+  "/activity",
+  "/arena-fortress",
+  "/circuitbreaker",
+  "/commit-golf",
+  "/consensus-fast",
+  "/create",
+  "/cudafast",
+  "/curvesmash",
+  "/dcp",
+  "/depircheaper",
+  "/ecdsafail-lean",
+  "/evm.fast",
+  "/giveaway-rules",
+  "/labinius",
+  "/leaderboard",
+  "/lighter",
+  "/mlxfast",
+  "/openrsi",
+  "/privacy",
+  "/recursion.fast",
+  "/shorecdlp",
+  "/shrincspl-us",
+  "/terms",
+  "/virtualembryo"
+ ],
  "snapshots": {
   "api_challenges": [
    "Holindauer/curvesmash",
