@@ -123,21 +123,20 @@
   "homepage": {
    "links": [
     "/challenges.md",
-    "/commit-golf",
-    "/consensus-fast",
     "/create",
-    "/depircheaper",
+    "/curvesmash",
+    "/ecdsafail-lean",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
     "/llms.txt",
+    "/openrsi",
     "/privacy",
-    "/recursion.fast",
-    "/shrincspl-us",
+    "/shorecdlp",
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 18"
+   "showing": "6 of 19"
   },
   "layr_repos": [
    "EigenHopper",
@@ -416,7 +415,7 @@
    "eigenlabs-yukon-staging/btc-mass-migration": "https://github.com/eigenlabs-yukon-staging/btc-mass-migration/pull/1",
    "eigenlabs-yukon-staging/btc-mass-migration-v2": "https://github.com/eigenlabs-yukon-staging/btc-mass-migration-v2/pull/3",
    "eigenlabs-yukon-staging/demo-longest-maze-21b": "https://github.com/eigenlabs-yukon-staging/demo-longest-maze-21b/pull/2",
-   "eigenlabs-yukon-staging/depircheaper-pareto": "https://github.com/eigenlabs-yukon-staging/depircheaper-pareto/pull/280",
+   "eigenlabs-yukon-staging/depircheaper-pareto": "https://github.com/eigenlabs-yukon-staging/depircheaper-pareto/pull/286",
    "eigenlabs-yukon-staging/ecdl-asymptotic-speedup": "https://github.com/eigenlabs-yukon-staging/ecdl-asymptotic-speedup/pull/3",
    "eigenlabs-yukon-staging/ecdl-asymptotic-speedup-v2": "https://github.com/eigenlabs-yukon-staging/ecdl-asymptotic-speedup-v2/pull/3",
    "eigenlabs-yukon-staging/factor-breaker": "https://github.com/eigenlabs-yukon-staging/factor-breaker/pull/12",
