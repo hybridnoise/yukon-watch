@@ -123,21 +123,21 @@
   "homepage": {
    "links": [
     "/challenges.md",
-    "/commit-golf",
-    "/consensus-fast",
     "/create",
-    "/depircheaper",
+    "/curvesmash",
+    "/evm.fast",
     "/giveaway-rules",
+    "/labinius",
     "/leaderboard",
     "/lighter",
     "/llms.txt",
+    "/openrsi",
     "/privacy",
-    "/recursion.fast",
-    "/shrincspl-us",
+    "/shorecdlp",
     "/terms",
     "/virtualembryo"
    ],
-   "showing": "6 of 18"
+   "showing": "6 of 11"
   },
   "layr_repos": [
    "EigenHopper",
@@ -430,7 +430,7 @@
    "eigenlabs-yukon-staging/demo-snake-in-the-box-7": "https://github.com/eigenlabs-yukon-staging/demo-snake-in-the-box-7/pull/2",
    "eigenlabs-yukon-staging/demo-sorting-network-10": "https://github.com/eigenlabs-yukon-staging/demo-sorting-network-10/pull/5",
    "eigenlabs-yukon-staging/depircheaper-pareto": "https://github.com/eigenlabs-yukon-staging/depircheaper-pareto/pull/291",
-   "eigenlabs-yukon-staging/depircheaper-pareto-v2": "https://github.com/eigenlabs-yukon-staging/depircheaper-pareto-v2/pull/19",
+   "eigenlabs-yukon-staging/depircheaper-pareto-v2": "https://github.com/eigenlabs-yukon-staging/depircheaper-pareto-v2/pull/21",
    "eigenlabs-yukon-staging/ecdl-asymptotic-speedup": "https://github.com/eigenlabs-yukon-staging/ecdl-asymptotic-speedup/pull/3",
    "eigenlabs-yukon-staging/ecdl-asymptotic-speedup-v2": "https://github.com/eigenlabs-yukon-staging/ecdl-asymptotic-speedup-v2/pull/3",
    "eigenlabs-yukon-staging/factor-breaker": "https://github.com/eigenlabs-yukon-staging/factor-breaker/pull/12",
@@ -454,7 +454,7 @@
    "eigenlabs-yukon-staging/proof-golf-quantum-lattices-full-paper": "https://github.com/eigenlabs-yukon-staging/proof-golf-quantum-lattices-full-paper/pull/78",
    "eigenlabs-yukon-staging/random-circuit-block-cipher": "https://github.com/eigenlabs-yukon-staging/random-circuit-block-cipher/pull/49",
    "eigenlabs-yukon-staging/shrink-praxis": "https://github.com/eigenlabs-yukon-staging/shrink-praxis/pull/1184",
-   "eigenlabs-yukon-staging/shrink-praxis-bls24-477": "https://github.com/eigenlabs-yukon-staging/shrink-praxis-bls24-477/pull/11",
+   "eigenlabs-yukon-staging/shrink-praxis-bls24-477": "https://github.com/eigenlabs-yukon-staging/shrink-praxis-bls24-477/pull/12",
    "eigenlabs-yukon-staging/sidon-set-1-to-100": "https://github.com/eigenlabs-yukon-staging/sidon-set-1-to-100/pull/96",
    "eigenlabs-yukon-staging/toy-golomb-ruler-8-vbqa": "https://github.com/eigenlabs-yukon-staging/toy-golomb-ruler-8-vbqa/pull/10",
    "eigenlabs-yukon-staging/yukon-test-challenge-bowen": "https://github.com/eigenlabs-yukon-staging/yukon-test-challenge-bowen/pull/11",
