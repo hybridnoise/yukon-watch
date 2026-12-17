@@ -126,21 +126,21 @@
   "homepage": {
    "links": [
     "/challenges.md",
-    "/consensus-fast",
     "/create",
-    "/depircheaper",
+    "/cudafast",
+    "/curvesmash",
+    "/evm.fast",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
     "/llms.txt",
     "/mlxfast",
+    "/openrsi",
     "/privacy",
-    "/recursion.fast",
     "/terms",
-    "/tpow-fast",
     "/virtualembryo"
    ],
-   "showing": "6 of 20"
+   "showing": "6 of 12"
   },
   "layr_repos": [
    "EigenHopper",
