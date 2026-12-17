@@ -124,17 +124,16 @@
   "homepage": {
    "links": [
     "/challenges.md",
-    "/consensus-fast",
     "/create",
-    "/depircheaper",
+    "/curvesmash",
+    "/ecdsafail-lean",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
     "/llms.txt",
-    "/mlxfast",
+    "/openrsi",
     "/privacy",
-    "/recursion.fast",
-    "/shrincspl-us",
+    "/shorecdlp",
     "/terms",
     "/virtualembryo"
    ],
