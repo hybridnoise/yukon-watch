@@ -1149,21 +1149,20 @@
   "homepage": {
    "links": [
     "/challenges.md",
-    "/consensus-fast",
     "/create",
-    "/depircheaper",
+    "/curvesmash",
+    "/ecdsafail-lean",
     "/giveaway-rules",
     "/leaderboard",
     "/lighter",
     "/llms.txt",
-    "/mlxfast",
+    "/openrsi",
     "/privacy",
-    "/recursion.fast",
+    "/shorecdlp",
     "/terms",
-    "/tpow-fast",
     "/virtualembryo"
    ],
-   "showing": "6 of 20"
+   "showing": "6 of 19"
   },
   "layr_repos": [
    "EigenHopper",
@@ -1456,14 +1455,14 @@
    "eigenlabs-yukon-staging/bsc-2000-1000": "https://github.com/eigenlabs-yukon-staging/bsc-2000-1000/pull/215",
    "eigenlabs-yukon-staging/btc-mass-migration": "https://github.com/eigenlabs-yukon-staging/btc-mass-migration/pull/1",
    "eigenlabs-yukon-staging/btc-mass-migration-v2": "https://github.com/eigenlabs-yukon-staging/btc-mass-migration-v2/pull/3",
-   "eigenlabs-yukon-staging/countdown-fifty": "https://github.com/eigenlabs-yukon-staging/countdown-fifty/pull/2",
+   "eigenlabs-yukon-staging/countdown-fifty": "https://github.com/eigenlabs-yukon-staging/countdown-fifty/pull/3",
    "eigenlabs-yukon-staging/demo-colour-the-graph-16": "https://github.com/eigenlabs-yukon-staging/demo-colour-the-graph-16/pull/2",
    "eigenlabs-yukon-staging/demo-fifty-city-tour": "https://github.com/eigenlabs-yukon-staging/demo-fifty-city-tour/pull/5",
    "eigenlabs-yukon-staging/demo-longest-maze-21b": "https://github.com/eigenlabs-yukon-staging/demo-longest-maze-21b/pull/6",
    "eigenlabs-yukon-staging/demo-low-autocorrelation-64": "https://github.com/eigenlabs-yukon-staging/demo-low-autocorrelation-64/pull/12",
    "eigenlabs-yukon-staging/demo-methuselah-torus-20": "https://github.com/eigenlabs-yukon-staging/demo-methuselah-torus-20/pull/11",
    "eigenlabs-yukon-staging/demo-pangram-golf": "https://github.com/eigenlabs-yukon-staging/demo-pangram-golf/pull/8",
-   "eigenlabs-yukon-staging/demo-peaceful-queens-8": "https://github.com/eigenlabs-yukon-staging/demo-peaceful-queens-8/pull/4",
+   "eigenlabs-yukon-staging/demo-peaceful-queens-8": "https://github.com/eigenlabs-yukon-staging/demo-peaceful-queens-8/pull/5",
    "eigenlabs-yukon-staging/demo-prisoners-dilemma-cup": "https://github.com/eigenlabs-yukon-staging/demo-prisoners-dilemma-cup/pull/2",
    "eigenlabs-yukon-staging/demo-regex-golf-18": "https://github.com/eigenlabs-yukon-staging/demo-regex-golf-18/pull/9",
    "eigenlabs-yukon-staging/demo-sensible-pangram-golf": "https://github.com/eigenlabs-yukon-staging/demo-sensible-pangram-golf/pull/7",
