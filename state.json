@@ -1150,21 +1150,20 @@
   "homepage": {
    "links": [
     "/challenges.md",
-    "/consensus-fast",
     "/create",
+    "/curvesmash",
+    "/ecdsafail-lean",
     "/giveaway-rules",
-    "/hermite-svp",
     "/leaderboard",
     "/lighter",
     "/llms.txt",
-    "/mlxfast",
+    "/openrsi",
     "/privacy",
-    "/recursion.fast",
+    "/shorecdlp",
     "/terms",
-    "/tpow-fast",
     "/virtualembryo"
    ],
-   "showing": "6 of 21"
+   "showing": "6 of 19"
   },
   "layr_repos": [
    "EigenHopper",
@@ -1474,7 +1473,7 @@
    "eigenlabs-yukon-staging/demo-snake-in-the-box-7": "https://github.com/eigenlabs-yukon-staging/demo-snake-in-the-box-7/pull/3",
    "eigenlabs-yukon-staging/demo-sorting-network-10": "https://github.com/eigenlabs-yukon-staging/demo-sorting-network-10/pull/6",
    "eigenlabs-yukon-staging/depircheaper-complexity": "https://github.com/eigenlabs-yukon-staging/depircheaper-complexity/pull/26",
-   "eigenlabs-yukon-staging/depircheaper-complexity-v2": "https://github.com/eigenlabs-yukon-staging/depircheaper-complexity-v2/pull/12",
+   "eigenlabs-yukon-staging/depircheaper-complexity-v2": "https://github.com/eigenlabs-yukon-staging/depircheaper-complexity-v2/pull/14",
    "eigenlabs-yukon-staging/depircheaper-pareto": "https://github.com/eigenlabs-yukon-staging/depircheaper-pareto/pull/291",
    "eigenlabs-yukon-staging/depircheaper-pareto-v2": "https://github.com/eigenlabs-yukon-staging/depircheaper-pareto-v2/pull/60",
    "eigenlabs-yukon-staging/depircheaper-pareto-v3": "https://github.com/eigenlabs-yukon-staging/depircheaper-pareto-v3/pull/4",
