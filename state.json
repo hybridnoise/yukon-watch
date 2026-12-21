@@ -1150,8 +1150,11 @@
   "homepage": {
    "links": [
     "/challenges.md",
+    "/commit-golf",
     "/consensus-fast",
     "/create",
+    "/cudafast",
+    "/depircheaper",
     "/giveaway-rules",
     "/hermite-svp",
     "/leaderboard",
@@ -1160,11 +1163,12 @@
     "/mlxfast",
     "/privacy",
     "/recursion.fast",
+    "/shrincspl-us",
     "/terms",
     "/tpow-fast",
     "/virtualembryo"
    ],
-   "showing": "6 of 21"
+   "showing": null
   },
   "layr_repos": [
    "EigenHopper",
