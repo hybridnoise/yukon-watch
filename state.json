@@ -1154,6 +1154,7 @@
     "/consensus-fast",
     "/create",
     "/cudafast",
+    "/curvesmash",
     "/depircheaper",
     "/giveaway-rules",
     "/hermite-svp",
@@ -1165,8 +1166,7 @@
     "/recursion.fast",
     "/shrincspl-us",
     "/terms",
-    "/tpow-fast",
-    "/virtualembryo"
+    "/tpow-fast"
    ],
    "showing": null
   },
