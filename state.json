@@ -1150,23 +1150,22 @@
   "homepage": {
    "links": [
     "/challenges.md",
-    "/circuitbreaker",
-    "/commit-golf",
-    "/consensus-fast",
     "/create",
-    "/dcp",
-    "/depircheaper",
+    "/cudafast",
+    "/curvesmash",
+    "/ecdsafail-lean",
+    "/evm.fast",
     "/giveaway-rules",
-    "/hermite-svp",
+    "/hashsmash",
+    "/heesch",
     "/leaderboard",
     "/lighter",
     "/llms.txt",
+    "/mlxfast",
     "/openrsi",
     "/privacy",
-    "/recursion.fast",
-    "/shrincspl-us",
-    "/terms",
-    "/tpow-fast"
+    "/shorecdlp",
+    "/terms"
    ],
    "showing": null
   },
