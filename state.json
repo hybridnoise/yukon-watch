@@ -63,7 +63,7 @@
    "eigenlabs/commit-golf/commit-golf-96-32-product": "open",
    "eigenlabs/commit-golf/pareto": "open",
    "eigenlabs/commit-golf/product": "open",
-   "eigenlabs/consensus-fast/full": "open",
+   "eigenlabs/consensus-fast/full": "closed",
    "eigenlabs/cudafast-muse-glimmer-30b": "closed",
    "eigenlabs/doubly-efficient-pir/main": "open",
    "eigenlabs/ecdsafail-lean/lean": "open",
@@ -1150,8 +1150,8 @@
   "homepage": {
    "links": [
     "/challenges.md",
+    "/circuitbreaker",
     "/commit-golf",
-    "/consensus-fast",
     "/create",
     "/curvesmash",
     "/dcp",
