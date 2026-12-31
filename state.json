@@ -1110,7 +1110,7 @@
    "eigenlabs/shorecdlp/lean": "open",
    "eigenlabs/shrincspl-us/full": "open",
    "eigenlabs/sig-golf/full": "closed",
-   "eigenlabs/tpow-gpu-pow/h100-nvl": "open",
+   "eigenlabs/tpow-gpu-pow/h100-nvl": "closed",
    "gpsanant/ecdsafail": "failed",
    "gpsanant/ecdsafail-2": "failed",
    "gpsanant/ecdsafail-3": "closed",
@@ -1156,6 +1156,7 @@
     "/curvesmash",
     "/dcp",
     "/depircheaper",
+    "/evm.fast",
     "/giveaway-rules",
     "/hermite-svp",
     "/leaderboard",
@@ -1165,8 +1166,7 @@
     "/privacy",
     "/recursion.fast",
     "/shrincspl-us",
-    "/terms",
-    "/tpow-fast"
+    "/terms"
    ],
    "showing": null
   },
