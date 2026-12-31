@@ -1461,15 +1461,15 @@
    "eigenlabs-yukon-staging/bsc-2000-1000": "https://github.com/eigenlabs-yukon-staging/bsc-2000-1000/pull/215",
    "eigenlabs-yukon-staging/btc-mass-migration": "https://github.com/eigenlabs-yukon-staging/btc-mass-migration/pull/1",
    "eigenlabs-yukon-staging/btc-mass-migration-v2": "https://github.com/eigenlabs-yukon-staging/btc-mass-migration-v2/pull/3",
-   "eigenlabs-yukon-staging/concrete-depir-v1-n1e12": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e12/pull/50",
-   "eigenlabs-yukon-staging/concrete-depir-v1-n1e14": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e14/pull/50",
-   "eigenlabs-yukon-staging/concrete-depir-v1-n1e15": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e15/pull/74",
+   "eigenlabs-yukon-staging/concrete-depir-v1-n1e12": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e12/pull/51",
+   "eigenlabs-yukon-staging/concrete-depir-v1-n1e14": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e14/pull/52",
+   "eigenlabs-yukon-staging/concrete-depir-v1-n1e15": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e15/pull/76",
    "eigenlabs-yukon-staging/concrete-depir-v1-n1e16": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e16/pull/6",
-   "eigenlabs-yukon-staging/concrete-depir-v1-n1e17": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e17/pull/52",
-   "eigenlabs-yukon-staging/concrete-depir-v1-n1e18": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e18/pull/17",
+   "eigenlabs-yukon-staging/concrete-depir-v1-n1e17": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e17/pull/54",
+   "eigenlabs-yukon-staging/concrete-depir-v1-n1e18": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e18/pull/18",
    "eigenlabs-yukon-staging/concrete-depir-v1-n1e19": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e19/pull/16",
    "eigenlabs-yukon-staging/concrete-depir-v1-n1e20": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e20/pull/7",
-   "eigenlabs-yukon-staging/concrete-depir-v1-n1e21": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e21/pull/22",
+   "eigenlabs-yukon-staging/concrete-depir-v1-n1e21": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e21/pull/23",
    "eigenlabs-yukon-staging/concrete-depir-v1-n1e24": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e24/pull/14",
    "eigenlabs-yukon-staging/concrete-depir-v1-n1e9": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-n1e9/pull/19",
    "eigenlabs-yukon-staging/concrete-depir-v1-theorems": "https://github.com/eigenlabs-yukon-staging/concrete-depir-v1-theorems/pull/35",
@@ -1538,7 +1538,7 @@
    "layr-labs/hash-smash-pareto": "https://github.com/Layr-Labs/hash-smash-pareto/pull/1707",
    "layr-labs/labinius-fast-challenge": "https://github.com/Layr-Labs/labinius-fast-challenge/pull/3345",
    "mooselumph/hash-smash-pareto": "https://github.com/mooselumph/hash-smash-pareto/pull/382",
-   "proximity-prize/proximity-prize": "https://github.com/proximity-prize/proximity-prize/pull/1015"
+   "proximity-prize/proximity-prize": "https://github.com/proximity-prize/proximity-prize/pull/1017"
   }
  }
 }
